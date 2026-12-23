@@ -1,0 +1,508 @@
+name: starter blue 11 bees
+closeRobloxHours: 0
+planterSettingsMigrated: false
+discord:
+    enabled: false
+join:
+    fallbackToPublicServer: true
+    preferredHiveSlot: 1
+    hiveClaimMethod: detect
+window:
+    windowConfigId: ""
+    windowSize: full
+player: {}
+patterns:
+    defaults: []
+    active:
+        - config:
+            position: center
+            length: 1
+            width: 1
+            distance: 5
+            pitch: 3
+            yaw: 3
+            backpackPercent: 95
+            seconds: 600
+            shiftLock: true
+            walkReturn: true
+            driftComp: true
+            gatherPattern: AI Gather
+          id: blueflower-1
+          field: blueflower
+          order: 1
+        - config:
+            position: center
+            length: 1
+            width: 1
+            distance: 5
+            pitch: 3
+            yaw: 3
+            backpackPercent: 95
+            seconds: 600
+            shiftLock: true
+            walkReturn: true
+            driftComp: true
+            gatherPattern: AI Gather
+          id: bamboo-1
+          field: bamboo
+          order: 2
+    alignmentLevel: high
+dispensers:
+    blueberry: true
+    strawberry: true
+    coconut: false
+    treat: true
+    honey: true
+    wealthClock: true
+    antPass: false
+    roboPass: false
+    royalJelly: false
+    glue: false
+    honeystorm:
+        enabled: false
+        gatherTokens: false
+    stickerPrinter:
+        enabled: false
+        eggType: basic
+    beesmas:
+        stockings: false
+        honeyWreath: false
+        beesmasFeast: false
+        gingerbreadHouse: false
+        snowMachine: false
+        candles: false
+        samovar: false
+        lidArt: false
+    memoryMatch:
+        disabledLoot: []
+        highPriorityLoot: []
+        basic:
+            enabled: false
+            disabledLoot: []
+        mega:
+            enabled: false
+            disabledLoot: []
+        extreme:
+            enabled: false
+            disabledLoot: []
+        winter:
+            enabled: false
+            disabledLoot: []
+routing:
+    tasks: []
+    disableCannon: false
+    disableGlider: false
+    safePaths: true
+    alignmentStuds: 0
+    resetPenalty: 1
+    maxTaskRetries: 5
+convert:
+    convertBalloon: false
+    minMinutes: 0
+    maxMinutes: 30
+    minBackpackPercent: 0
+    maxBackpackPercent: 80
+    minBlessing: 10
+    finishAfterRefresh: true
+gather:
+    ai:
+        tokens:
+            - type: Festive Gift
+              disabled: false
+              priority: 85
+            - type: Long Buff
+              disabled: false
+              priority: 90
+            - type: Balloon
+              disabled: false
+              priority: 80
+            - type: Party Balloons
+              disabled: false
+              priority: 92
+            - type: Berries
+              disabled: false
+              priority: 1000
+            - type: Windy Bee
+              disabled: false
+              priority: 1
+            - type: Honey Token
+              disabled: false
+              priority: 80
+            - type: Token Link
+              disabled: false
+              priority: 10000
+            - type: Melody
+              disabled: false
+              priority: 96
+            - type: Fruits
+              disabled: false
+              priority: 1000
+            - type: Frogs
+              disabled: false
+              priority: 91
+            - type: Stick Nymph
+              disabled: false
+              priority: 1
+            - type: Tabby Love
+              disabled: false
+              priority: 92
+            - type: Sprinkler
+              disabled: false
+              priority: 70
+            - type: Basic Sprinkler
+              disabled: false
+              priority: 65
+            - type: Consumables
+              disabled: false
+              priority: 1000
+            - type: Buffs
+              disabled: false
+              priority: 1000
+            - type: Rare Items
+              disabled: false
+              priority: 1000
+            - type: Beans
+              disabled: false
+              priority: 1000
+            - type: Rage
+              disabled: false
+              priority: 1
+            - type: Sparkle
+              disabled: false
+              priority: 1
+            - type: Focus
+              disabled: false
+              priority: 97
+            - type: Boost
+              disabled: false
+              priority: 88
+            - type: Bear Morph
+              disabled: false
+              priority: 150
+            - type: Inflate Balloons
+              disabled: false
+              priority: 91
+            - type: Star Shower
+              disabled: false
+              priority: 85
+            - type: Baby Love
+              disabled: false
+              priority: 94
+            - type: Waxes
+              disabled: false
+              priority: 1000
+            - type: Passes
+              disabled: false
+              priority: 1000
+            - type: Fuzz Bombs
+              disabled: false
+              priority: 75
+            - type: Bomb
+              disabled: false
+              priority: 85
+            - type: Haste
+              disabled: false
+              priority: 95
+            - type: Eggs
+              disabled: false
+              priority: 1000
+            - type: Sprout
+              disabled: false
+              priority: 1
+            - type: Tickets
+              disabled: false
+              priority: 1000
+            - type: Mark
+              disabled: false
+              priority: 76
+            - type: Inspire
+              disabled: false
+              priority: 95.5
+            - type: Loot
+              disabled: false
+              priority: 65
+        maxFPS: 10
+        disableDownscaling: true
+        lootMode: false
+        ecoMode: false
+        showOverlay: true
+        overlayBackend: ulw
+    disableGathering: false
+    useDipper: false
+    inactiveHoneyTimeout: 10
+    fullBackpackTimeout: 5
+    fastPineReturnPath: false
+    sprinklerSpacing: 12
+quest:
+    polarBear:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+    blackBear:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+    brownBear:
+        enabled: true
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+    rileyBee:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+        buyAntPass: false
+        rageTokenAnt: false
+    buckoBee:
+        enabled: false
+        priority: 0
+        interrupt: false
+        useGumdrops: false
+        buyAntPass: false
+        rageTokenAnt: false
+vicHop:
+    enabled: false
+    role: main
+    serverHop: true
+    claimHive: false
+    hopTimeout: 30
+    skipSpider: false
+    skipPepper: false
+    joinNewBattle: true
+    joinInProgressBattle: true
+    vicMinHealthPercent: 0.2
+    joinEmptyServers: false
+    rejoinAfterHours: 2
+mondoHop:
+    enabled: false
+    role: main
+    lootSeconds: 30
+    lootAI: false
+    lootPriority: []
+rbcGather:
+    enabled: false
+    role: main
+    redPollenField: mushroom
+    bluePollenField: blueflower
+    whitePollenField: dandelion
+    anyPollenField: mushroom
+    fieldNavigationMode: hard-easy
+    switchThreshold: 80
+    altRejoinOnDeath: false
+    altResetDisabled: false
+    detectQuestAfterRound: 5
+    maxAltsOnField: 2
+buff:
+    consumables: []
+    mondo:
+        enabled: false
+        buffTime: 60
+        kill: false
+        useAI: false
+        interrupt: false
+    stickerStack:
+        enabled: false
+        useTickets: true
+        useStickers: false
+        interrupt: false
+    tadSync:
+        enabled: false
+        role: main
+        usePineAltPattern: true
+        useBambooAltPattern: true
+        useBlueFlowerAltPattern: true
+        returnField: pinetree
+        resetToField: false
+        glitterExtension: false
+        glitterFields: []
+    hqBooster:
+        redBooster: false
+        blueBooster: false
+        mountainBooster: false
+        gatherBoostedField: false
+        staggerBoosts: false
+        restrictedFields: []
+    windShrine:
+        enabled: false
+        item: ""
+        quantity: 1
+    autoFieldBoost:
+        enabled: false
+        useDice: true
+        useGlitter: true
+        useBooster: true
+        diceLimit: 0
+        glitterLimit: 0
+        enableBoostLimit: false
+        boostTotalLimit: 0
+        boostEvery: 750
+alt: {}
+macro:
+    keyDelay: 50
+    loadTimeout: 30
+    beesmasForceEnabled: false
+    includeTextInHourlyEmbed: true
+    discordRichPresenceEnabled: false
+    disableItemTracking: false
+kill:
+    monsterRespawnPercent: 0
+    disableAILootCollection: false
+    disabledLootGroups: []
+    bugRun:
+        ladybug:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        rhinoBeetle:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        spider:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        mantis:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        scorpion:
+            loot: true
+            minTime: 0
+            enabledFields: []
+        werewolf:
+            loot: true
+            minTime: 0
+            enabledFields: []
+    stumpSnail:
+        enabled: false
+        kill: true
+        requireBabyLove: true
+        aiBattle: true
+        targetHealth: 30000000
+        maxKillTimeSeconds: 1800
+        amuletOption: ignore
+planter:
+    disabled: true
+    gatherLoot: true
+    searchMissingPlanters: false
+    pathfindWhenPlanting: false
+    resetWhenHarvesting: false
+    useTimeAsCursor: false
+    autoPlanters:
+        enabled: true
+        harvestAutomatically: true
+        harvestAfterHours: 2
+        harvestMinHours: 2
+        harvestFullyGrown: false
+        buildNectars: 3
+        maintainNectars: 0
+        degradationMultiplier: 1
+        maxPlanters: 3
+        buildGateFraction: 0.35
+        nearCapStartHours: 22.5
+        nearCapPenaltyWeight: 0.25
+        maxSlotsPerNectarEarly: 2
+        gatherFieldNectarSipping: false
+        gatherFieldNectarRequire: false
+        fields:
+            - field: Mushroom
+              disabled: false
+              disabledPlanters: []
+            - field: Stump
+              disabled: false
+              disabledPlanters: []
+            - field: Pepper Patch
+              disabled: true
+              disabledPlanters: []
+            - field: Cactus
+              disabled: true
+              disabledPlanters: []
+            - field: Dandelion
+              disabled: false
+              disabledPlanters: []
+            - field: Mountain Top
+              disabled: true
+              disabledPlanters: []
+            - field: Sunflower
+              disabled: false
+              disabledPlanters: []
+            - field: Rose
+              disabled: true
+              disabledPlanters: []
+            - field: Spider
+              disabled: false
+              disabledPlanters: []
+            - field: Pumpkin
+              disabled: true
+              disabledPlanters: []
+            - field: Coconut
+              disabled: true
+              disabledPlanters: []
+            - field: Bamboo
+              disabled: false
+              disabledPlanters: []
+            - field: Pineapple
+              disabled: false
+              disabledPlanters: []
+            - field: Strawberry
+              disabled: false
+              disabledPlanters: []
+            - field: Pine Tree
+              disabled: true
+              disabledPlanters: []
+            - field: Clover
+              disabled: false
+              disabledPlanters: []
+            - field: Blue Flower
+              disabled: false
+              disabledPlanters: []
+        planters:
+            - planter: Plastic Planter
+              disabled: false
+              disabledFields: []
+            - planter: Heat-Treated Planter
+              disabled: true
+              disabledFields: []
+            - planter: Planter Of Plenty
+              disabled: true
+              disabledFields: []
+            - planter: Blue Clay Planter
+              disabled: false
+              disabledFields: []
+            - planter: Tacky Planter
+              disabled: false
+              disabledFields: []
+            - planter: Hydroponic Planter
+              disabled: true
+              disabledFields: []
+            - planter: Red Clay Planter
+              disabled: false
+              disabledFields: []
+            - planter: Pesticide Planter
+              disabled: false
+              disabledFields: []
+            - planter: Candy Planter
+              disabled: true
+              disabledFields: []
+            - planter: Petal Planter
+              disabled: true
+              disabledFields: []
+        nectars:
+            - type: Invigorating
+              target: 0
+              priority: 1
+            - type: Motivating
+              target: 0.8
+              priority: 4
+            - type: Refreshing
+              target: 0.5
+              priority: 2
+            - type: Satisfying
+              target: 0.65
+              priority: 3
+            - type: Comforting
+              target: 0.9
+              priority: 5
